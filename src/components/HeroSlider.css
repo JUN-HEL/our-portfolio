@@ -1,0 +1,69 @@
+.hero-slider {
+    width: 100%;
+    height: 100vh;
+}
+
+/* Each slide width must be controlled */
+.swiper-slide {
+    width: 80%;
+    height: 90vh;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    transition: 0.5s;
+}
+
+/* Background image */
+.slide {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Dark spiritual overlay */
+.slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(92, 46, 31, 0.5);
+}
+
+/* Pagination styling */
+.swiper-pagination {
+    bottom: 30px !important;
+}
+
+.swiper-pagination-bullet {
+    background: #e8b885;
+    opacity: 0.6;
+}
+
+.swiper-pagination-bullet-active {
+    background: #e76f00;
+    opacity: 1;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .hero-slider {
+        height: 100vh;
+    }
+
+    .swiper-slide {
+        width: 95% !important;
+        /* Almost full width */
+        height: 100vh;
+        border-radius: 15px;
+    }
+
+    .slide {
+        height: 100%;
+    }
+
+    .swiper-pagination {
+        bottom: 20px !important;
+    }
+}
